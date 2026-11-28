@@ -3,8 +3,8 @@
 **Repository name required by the assignment:** `Python-Activity-Based-Learning`
 
 ## Student details
-- Name: Kanniganti Sanjay Chowdary
-- Roll number: NIAT:N26V01A0428  NRI:26000767
+- Name: Valiveti Sai Vedish
+- Roll number: NIAT:N26V01A0356  NRI:26000822
 - Branch: CSE
 - Section: Section 5 
 
